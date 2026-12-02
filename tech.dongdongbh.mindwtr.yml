@@ -100,7 +100,7 @@ modules:
         - npm_config_audit=false
         - npm_config_fund=false
         - npm_config_update_notifier=false
-        - VITE_ANALYTICS_RELEASE_VERSION=v1.3.9
+        - VITE_ANALYTICS_RELEASE_VERSION=v1.4.0-rc.1
         - VITE_DROPBOX_APP_KEY=7ob82zg0lx0arkp
         - VITE_FEEDBACK_ENDPOINT_URL=https://feedback.mindwtr.app
     build-commands:
@@ -211,7 +211,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/dongdongbh/Mindwtr.git
-        commit: 24d99724c599ef05d09f0140f59b5ecf65235b86
+        commit: fc1bd8516899c283bca8149f2f0c8bd17f1448f3
       # Mindwtr #1314: ask the Secret portal once per launch (upstream c5dc4dc57).
       - tech.dongdongbh.mindwtr.node-sources.json
       - tech.dongdongbh.mindwtr.cargo-sources.json
